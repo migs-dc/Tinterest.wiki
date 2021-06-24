@@ -26,6 +26,6 @@ Tinterest is a Pinterest clone. It is an social media app based on a visual disc
 ### 6. Search Users or Posts (1 day)
 * Users can search for other users and posts
 
-### Production README (0.5 day)
+### 7. Production README (0.5 day)
 
  
