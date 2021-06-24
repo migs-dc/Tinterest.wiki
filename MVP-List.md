@@ -2,7 +2,7 @@ Tinterest is a Pinterest clone. It is an social media app based on a visual disc
 
 ### Hosting on Heroku (1 day)
 
-### 1. User Authentication (1-2 days)
+### 1. User Authentication (2 days)
 * Users can create a new account (sign up), login and logout
 * Users will be able to use a demo user 
 * Limit access to features unless the user logs in
@@ -15,7 +15,7 @@ Tinterest is a Pinterest clone. It is an social media app based on a visual disc
 * Users can edit their boards
 * Users can edit their profile (name, username, email, password)
 
-### 4. Save Pins to Boards and Follow (1-2 days)
+### 4. Save Pins to Boards and Follow (2 days)
 * Users can save pins
 * Users can group their pins in boards (categories)
 * Users can follow other users they like
