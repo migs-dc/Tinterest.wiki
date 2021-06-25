@@ -79,7 +79,7 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `follower_id`   | integer       | not null, indexed, foreign key |
-| `board_id`   | integer       | not null, indexed, foreign key |
+| `board_id`      | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
@@ -87,3 +87,5 @@
 * `board_id` on `boards`
 * Indexed on `follower_id`
 * Indexed on `board_id`
+
+_note: table names and column names among other things are subject to change_
