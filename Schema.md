@@ -68,10 +68,10 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-`follower_id` on `users`
-`followed_id` on `users`
-Indexed on `follower_id`
-Indexed on `followed_id`
+* `follower_id` on `users`
+* `followed_id` on `users`
+* Indexed on `follower_id`
+* Indexed on `followed_id`
 
 ## `follows_boards`
 
@@ -83,7 +83,7 @@ Indexed on `followed_id`
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-`follower_id` on `users`
-`board_id` on `boards`
-Indexed on `follower_id`
-Indexed on `board_id`
+* `follower_id` on `users`
+* `board_id` on `boards`
+* Indexed on `follower_id`
+* Indexed on `board_id`
