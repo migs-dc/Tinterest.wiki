@@ -50,8 +50,10 @@
 &ensp;&ensp; errors: {  
 &ensp;&ensp;&ensp;&ensp; login: ["Incorrect username or password"],  
 &ensp;&ensp;&ensp;&ensp; pinForm: ["title cannot be empty"],  
+&ensp;&ensp;&ensp;&ensp; pinForm: ["title already taken"],  
 &ensp;&ensp;&ensp;&ensp; boardForm: ["title cannot be empty"]  
+&ensp;&ensp;&ensp;&ensp; boardForm: ["title already taken"],  
 &ensp;&ensp; },  
 
-&ensp;&ensp; session: { currentUserId: 6 }  
+&ensp;&ensp; session: { UserId: 6 }  
 }
