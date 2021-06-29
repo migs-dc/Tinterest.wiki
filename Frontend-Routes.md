@@ -1,19 +1,19 @@
 * `/`  
-** `Splash`  
+  * `Splash`
 * `/login`  
-** `SessionForm  
+  * `SessionForm`  
 * `/feed`  
-** `PinIndex`  
-*** `PinIndexItem`  
+  * `PinIndex`    
+    * `PinIndexItem`    
 * `users/:userID  
-** `ProfileComponent`  
-** `BoardIndex`  
-*** `BoardIndexItem`  
+  * `ProfileComponent`  
+  * `BoardIndex`  
+    * `BoardIndexItem`  
 * `/pins/new`  
-** `PinForm`  
-* `/boards/new`  
-** `BoardForm`  
+  * `PinForm`  
+  * `/boards/new`  
+  * `BoardForm`  
 * `pins/:pinID/edit`  
-** `PinForm`  
+  * `PinForm`  
 * `boards/:boardID/edit`  
-** `BoardForm`  
+  * `BoardForm`  
