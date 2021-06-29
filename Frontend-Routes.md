@@ -1,1 +1,19 @@
-* 
+* `/`
+** `Splash`
+* `/login`
+** `SessionForm
+* `/feed`
+** `PinIndex`
+*** `PinIndexItem`
+* `users/:userID
+** `ProfileComponent`
+** `BoardIndex`
+*** `BoardIndexItem`
+* `/pins/new`
+** `PinForm`
+* `/boards/new`
+** `BoardForm`
+* `pins/:pinID/edit`
+** `PinForm`
+* `boards/:boardID/edit`
+** `BoardForm`
