@@ -1,59 +1,62 @@
+```js
 {  
-&ensp;&ensp;  entities: {  
-&ensp;&ensp;&ensp;&ensp;    users: {  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      "6": {  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        id: 6,  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        username: "scorchdecorate",  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        email: "lata_macey@pmail.com"  
-&ensp;&ensp;&ensp;&ensp;&ensp;      },  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;     28: {  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        id: 28,  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        username: "royalcoriander",  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        email: "tihana_darja@fmail.com"  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      }  
-&ensp;&ensp;&ensp;&ensp;    },  
+entities: {  
+  users: {  
+    "6": {  
+      id: 6,  
+      username: "scorchdecorate",  
+      email: "lata_macey@pmail.com" 
+    },
+    28: {  
+      id: 28,  
+      username: "royalcoriander",  
+      email: "tihana_darja@fmail.com"  
+    }  
+  },  
 
-&ensp;&ensp;&ensp;&ensp;    pins: {  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      "7": {  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        id: 7,  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        userId: "6",  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        title: "sunflowers"  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        imageUrl:   "https://hosstools.com/wp-content/uploads/2020/10/black-oil-sunflower.jpg"  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      },  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      "12": {  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        id: 12,  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        userId: "28",  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        title: "royal blue goes well with peach"  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        imageUrl: "shorturl.at/iEQ45"  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      },  
-&ensp;&ensp;&ensp;&ensp;    },  
+  pins: {  
+    "7": {  
+      id: 7,  
+      userId: "6",  
+      title: "sunflowers"  
+      imageUrl:   "https://hosstools.com/wp-content/uploads/2020/10/black-oil-sunflower.jpg"  
+    },  
+    "12": {  
+      id: 12,  
+      userId: "28",  
+      title: "royal blue goes well with peach"  
+      imageUrl: "shorturl.at/iEQ45"  
+    },  
+  },  
 
-&ensp;&ensp;&ensp;&ensp;    boards: {  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      "1": {  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        id: 1,  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        userId: "6",  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        title: "flowers"   
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      },  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      "1": {  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        id: 1,  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        userId: "28",  
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        title: "royal blue complement"   
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;      }  
-&ensp;&ensp;&ensp;&ensp;    }  
+  boards: {  
+    "1": {  
+      id: 1,  
+      userId: "6",  
+      title: "flowers"   
+    },  
+    "1": {  
+      id: 1,  
+      userId: "28",  
+      title: "royal blue complement"   
+    }  
+  }  
 
-&ensp;&ensp; ui: {  
-&ensp;&ensp;&ensp;&ensp; loading: true/false  
-&ensp;&ensp;&ensp;&ensp; modal: true/false  
-&ensp;&ensp;&ensp;&ensp; darkmode: true/false  
-&ensp;&ensp; },  
+  ui: {  
+    loading: true/false  
+    modal: true/false  
+    darkmode: true/false  
+  },  
 
-&ensp;&ensp; errors: {  
-&ensp;&ensp;&ensp;&ensp; login: ["Incorrect username or password"],  
-&ensp;&ensp;&ensp;&ensp; pinForm: ["title cannot be empty"],  
-&ensp;&ensp;&ensp;&ensp; pinForm: ["title already taken"],  
-&ensp;&ensp;&ensp;&ensp; boardForm: ["title cannot be empty"]  
-&ensp;&ensp;&ensp;&ensp; boardForm: ["title already taken"],  
-&ensp;&ensp; },  
+  errors: {  
+    login: ["Incorrect username or password"],  
+    pinForm: ["title cannot be empty"],  
+    pinForm: ["title already taken"],  
+    boardForm: ["title cannot be empty"]  
+    boardForm: ["title already taken"],  
+  },  
 
-&ensp;&ensp; session: { UserId: 6 }  
+  session: { UserId: 6 }  
 }
+
+```
