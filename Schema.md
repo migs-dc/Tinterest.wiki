@@ -43,7 +43,7 @@
 * Indexed on `user_id`
 * Indexed on `title`
 
-## `saves`
+## `user_pins`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
