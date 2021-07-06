@@ -13,7 +13,6 @@
 * Indexed on `username, unique: true`
 * Indexed on `email, unique: true`
 * Indexed on `session_token, unique: true`
-
 * has many pins, boards, saves, followers and followees
 
 ## `pins`
@@ -30,7 +29,6 @@
 * `user_id` on `users`
 * Indexed on `user_id`
 * Indexed on `title`
-
 * belongs to user, belongs to board
 * has many saves
 
@@ -47,7 +45,6 @@
 * `user_id` on `users`
 * Indexed on `user_id`
 * Indexed on `title`
-
 * belongs to user
 * has many pins, has many saves
 
@@ -65,7 +62,6 @@
 * `pin_id` on `pins`
 * Indexed on `user_id`
 * Indexed on `pin_id`
-
 * belongs to user
 * belongs to pin
 
@@ -84,6 +80,5 @@
 * `followee_id` on `users` or `boards`
 * Indexed on `follower_id`
 * Indexed on `followee_id`
-
-belongs to user,
-belongs to board
+* belongs to user
+* belongs to board
