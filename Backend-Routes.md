@@ -25,6 +25,6 @@
 * `PATCH /api/boards/:id` - edit board
 * `DELETE /api/chirps/:id` - remove a board
 
-## `saves`
+## `user_pins`
 * `POST /api/saves` - save a pin
 * `DELETE /api/saves/:id` - delete a pin from saved board
