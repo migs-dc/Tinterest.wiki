@@ -14,6 +14,8 @@
 * Indexed on `email, unique: true`
 * Indexed on `session_token, unique: true`
 
+* has many pins, boards, saves, followers and followees
+
 ## `pins`
 
 | **column name** | **data type** | **details**               |
@@ -29,6 +31,9 @@
 * Indexed on `user_id`
 * Indexed on `title`
 
+* belongs to user, belongs to board
+* has many saves
+
 ## `boards`
 
 | **column name** | **data type** | **details**                    |
@@ -42,6 +47,9 @@
 * `user_id` on `users`
 * Indexed on `user_id`
 * Indexed on `title`
+
+* belongs to user
+* has many pins, has many saves
 
 ## `user_pins`
 
@@ -58,6 +66,9 @@
 * Indexed on `user_id`
 * Indexed on `pin_id`
 
+* belongs to user
+* belongs to pin
+
 ## `follows`
 
 | **column name** | **data type** | **details**                    |
@@ -73,3 +84,6 @@
 * `followee_id` on `users` or `boards`
 * Indexed on `follower_id`
 * Indexed on `followee_id`
+
+belongs to user,
+belongs to board
