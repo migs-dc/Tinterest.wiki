@@ -5,7 +5,7 @@
 * `/feed`  
   * `PinIndex`    
     * `PinIndexItem`    
-* `users/:userID  
+* `users/:userID`  
   * `ProfileComponent`  
   * `BoardIndex`  
     * `BoardIndexItem`  
