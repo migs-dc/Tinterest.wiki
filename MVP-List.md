@@ -11,7 +11,8 @@ Tinterest is a Pinterest clone. It is an social media app based on a visual disc
 * Users can create pins and boards
 * Users can edit pins
 
-### 4. User Profile
+### 4. User Profile (2 days)
+
 * Users can view their pins and boards
 * Users can save pins
 * Users can group their pins in boards (categories)
