@@ -56,7 +56,7 @@ entities: {
     boardForm: ["title already taken"],  
   },  
 
-  session: { UserId: 6 }  
+  session: { currentUserId: 6 }  
 }
 
 ```
