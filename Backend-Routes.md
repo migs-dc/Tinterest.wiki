@@ -32,4 +32,4 @@
 ## `follows`
 * `POST api/users/:user_id/follows` - follow a user
 * `POST api/boards/:board_id/follows` - follow a board
-* `DELETE api/follows/:id - unfollow` a user or a board
+* `DELETE api/follows/:id` - unfollow a user or a board
