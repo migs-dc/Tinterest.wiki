@@ -7,9 +7,10 @@ Tinterest is a Pinterest clone. It is an social media app based on a visual disc
 * Users will be able to use a demo user 
 * Limit access to features unless the user logs in
 
-### 3. Pins to Boards  (2 days)
+### 3. Pins and Boards  (2-3 days)
+* Users can view pins and boards
 * Users can create pins and boards
-* Users can edit pins
+* Users can edit pins and boards
 
 ### 4. User Profile (2 days)
 
