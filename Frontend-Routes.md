@@ -11,7 +11,7 @@
     * `BoardIndexItem`  
 * `/pins/new`  
   * `PinForm`  
-  * `/boards/new`  
+* `/boards/new`  
   * `BoardForm`  
 * `pins/:pinID/edit`  
   * `PinForm`  
