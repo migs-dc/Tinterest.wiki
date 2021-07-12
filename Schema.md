@@ -48,7 +48,7 @@
 * belongs to user
 * has many pins, has many saves
 
-## `pins_tables`
+## `pin_board`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
