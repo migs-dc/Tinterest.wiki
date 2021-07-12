@@ -48,6 +48,16 @@
 * belongs to user
 * has many pins, has many saves
 
+## `pins_tables`
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `board_id`      | integer       | not null, indexed, foreign key |
+| `fpin_id`       | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
 ## `user_pins`
 
 | **column name** | **data type** | **details**                    |
