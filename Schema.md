@@ -54,9 +54,14 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `board_id`      | integer       | not null, indexed, foreign key |
-| `fpin_id`       | integer       | not null, indexed, foreign key |
+| `pin_id`        | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+
+* `board_id` on `boards`
+* `pin_id` on `pins`
+* Indexed on `board_id`
+* Indexed on `pin_id`
 
 ## `user_pins`
 
